@@ -23,12 +23,12 @@
 <body>
 
 <h1>プライバシーポリシー — BAOOM!</h1>
-<p class="updated">最終更新: 2026-12-28　<a href="#en">English</a></p>
+<p class="updated">最終更新: 2027-01-02　<a href="#en">English</a></p>
 
 <p>Issei Harada（10percent studio。以下「当方」）は、iOS アプリ「BAOOM!」（以下「本アプリ」）での情報の扱いを次のとおり定めます。本アプリにアカウントの登録はありません。広告と、アプリ内課金（買い切りの「広告なし」「着せ替えぜんぶ」と、何度でも買える「スタミナ10個」）があります。</p>
 
-<h2>1. 送る情報（広告と、遊び方の統計）</h2>
-<p>本アプリは <strong>Google AdMob</strong> で広告を表示し、<strong>Google Analytics for Firebase</strong> で遊び方の統計を取ります。そのために、次の情報が Google に送られます。</p>
+<h2>1. 送る情報（広告と、遊び方の統計と、購入の記録）</h2>
+<p>本アプリは <strong>Google AdMob</strong> で広告を表示し、<strong>Google Analytics for Firebase</strong> で遊び方の統計を取り、<strong>Unity</strong> の課金の部品（Unity In-App Purchasing）で購入を処理します。そのために、次の情報が送られます。</p>
 <table>
   <tr><th>情報</th><th>目的</th><th>送り先</th></tr>
   <tr><td>広告の表示と反応（表示した、タップした）、端末の情報（機種、OS のバージョン、言語）、IP アドレスから推定されるおおよその地域</td><td>広告を表示し、効果を測り、不正を防ぐため</td><td>Google AdMob</td></tr>
@@ -36,6 +36,7 @@
   <tr><td>広告識別子（IDFA）。<strong>トラッキングを許可した場合だけ</strong></td><td>あなたに合った広告を表示するため</td><td>Google AdMob</td></tr>
   <tr><td>遊び方の統計（アプリを開いたこと、何回目の遊びか、得点・長さ・連鎖の数、開いた画面、アプリから離れたときの画面と遊んだ長さ、はじめの案内を終えたか、コインが増えた・減った数とその理由、スタミナの残り・切れた回数・増えた数とその理由、広告を見たか、どの品の購入のボタンを押したかと購入が済んだか）</td><td>どこで遊ぶのをやめたかを知り、本アプリを遊びやすくするため</td><td>Google Analytics for Firebase</td></tr>
   <tr><td>アプリごとに作られる識別子（アプリインスタンス ID、IDFV）、端末の情報（機種、OS のバージョン、言語）、IP アドレスから推定されるおおよその地域</td><td>統計で、同じ端末の記録をまとめて数えるため。広告識別子（IDFA）は統計には使いません</td><td>Google Analytics for Firebase</td></tr>
+  <tr><td>購入の記録（品の番号、取引の番号と内容）、アプリを入れた端末を区別するための番号、端末の情報（機種、OS のバージョン）。<strong>購入や復元をしたとき、またその確認のとき</strong></td><td>購入の処理と、購入の集計のため</td><td>Unity</td></tr>
 </table>
 <p>アプリを初めて開いたときに、iOS の「トラッキングの許可」を1回だけ伺います。許可しなくても、すべての機能を使えます。もらえる物も変わりません。許可は iPhone の <strong>設定 › プライバシーとセキュリティ › トラッキング</strong> からいつでも変えられます。「広告なし」を購入すると、広告は表示されません（続きもコイン2倍も、動画なしで使え、スタミナも減りません）。</p>
 <p>統計から、あなたの名前や連絡先が当方に分かることはありません（順位表に載せる得点の扱いは「4. 第三者サービスについて」をご覧ください）。位置情報の許可も求めません（上の表の「IP アドレスから推定されるおおよその地域」以外の位置情報は使いません）。</p>
@@ -44,7 +45,7 @@
 <p>氏名・メールアドレス・電話番号・正確な位置情報（GPS）など、あなたを特定できる情報を、本アプリを通じて当方が取得することはありません。</p>
 
 <h2>3. 端末の中にだけ保存される情報</h2>
-<p>遊ぶために、次の情報を端末内に保存します。<strong>順位表に送る得点と、「1. 送る情報」の統計を除いて、中身は端末の外へ送られません。</strong></p>
+<p>遊ぶために、次の情報を端末内に保存します。<strong>順位表に送る得点と、「1. 送る情報」の統計と購入の記録を除いて、中身は端末の外へ送られません。</strong></p>
 <table>
   <tr><th>保存する情報</th><th>目的</th></tr>
   <tr><td>遊んだ記録（自己ベスト、回数、コイン、着せ替えと模様替え、今日のお題の進み具合、今日のせいろの回数と記録、スタミナの残り）</td><td>続きから遊び、成績を表示するため</td></tr>
@@ -56,7 +57,7 @@
 
 <h2>4. 第三者サービスについて</h2>
 <p>本アプリの入手は App Store を通じて行われ、<a href="https://www.apple.com/legal/privacy/">Apple のプライバシーポリシー</a>が適用されます。アプリ内課金のお支払いは Apple が処理し、当方がカード番号などのお支払いの情報を受け取ることはありません。</p>
-<p>広告の表示には Google AdMob を使い、<a href="https://policies.google.com/privacy">Google のプライバシーポリシー</a>と <a href="https://policies.google.com/technologies/partner-sites">Google がパートナーのサイトやアプリからの情報を使う方法</a>が適用されます。遊び方の統計に使う Google Analytics for Firebase にも、同じポリシーが適用されます。</p>
+<p>広告の表示には Google AdMob を使い、<a href="https://policies.google.com/privacy">Google のプライバシーポリシー</a>と <a href="https://policies.google.com/technologies/partner-sites">Google がパートナーのサイトやアプリからの情報を使う方法</a>が適用されます。遊び方の統計に使う Google Analytics for Firebase にも、同じポリシーが適用されます。購入の処理に使う部品には <a href="https://unity.com/legal/privacy-policy">Unity のプライバシーポリシー</a>が適用されます。</p>
 
 <p>順位表には Apple の <strong>Game Center</strong> を使います。Game Center にサインインしているときだけ、遊び終えた得点と自己ベストを Apple に送ります。順位表には、得点と Game Center のニックネーム・アイコンが、ほかの人にも見える形で表示されます。サインインしなくても、順位表のほかはすべて遊べます。使うのをやめるときは、iPhone の <strong>設定 › Game Center</strong> でサインアウトしてください。本アプリは、あなたの Game Center の名前や ID を読み取りません。</p>
 
@@ -73,22 +74,23 @@
 <hr>
 
 <h1 id="en">Privacy Policy — BAOOM!</h1>
-<p class="updated">Last updated: 2026-12-26</p>
+<p class="updated">Last updated: 2027-01-02</p>
 <p>Issei Harada (10percent studio, "we") describes here how the iOS app "BAOOM!" ("the App") handles information. The App has no accounts. It shows ads and offers two one-time in-app purchases (No ads, All outfits) and one that can be bought repeatedly (10 energy).</p>
 
-<h2>1. Data sent for advertising and gameplay statistics</h2>
+<h2>1. Data sent for advertising, gameplay statistics and purchases</h2>
 <p>The App shows ads through <strong>Google AdMob</strong>. To do so, ad interactions (shown, tapped), device information (model, OS version, language) and an approximate region inferred from your IP address are sent to Google, to serve ads, measure them and prevent fraud. Google AdMob also receives diagnostics (launch time, hang rate, energy use and crash records of the ad component) to check that the ad component works correctly. The advertising identifier (IDFA) is sent <strong>only if you allow tracking</strong>. iOS asks for this permission once, when you first open the App. Declining changes nothing about the game or its rewards. You can change this at any time in <strong>Settings › Privacy &amp; Security › Tracking</strong>. If you buy "No ads", no ads are shown: you can continue and double your coins without a video.</p>
 <p>The App also uses <strong>Google Analytics for Firebase</strong> to collect gameplay statistics: app opens, how many games you have played, the score, length and chains of each game, which screens you open, the screen you were on and how long you had played when you left the App, whether you finished the tutorial, how many in-game coins you gain or spend and why, how much energy you have, gain and how often you run out, whether an ad was viewed, and which purchase button was tapped and whether the purchase completed. These are sent with an app-instance identifier, the identifier for vendor (IDFV), device information and an approximate region inferred from your IP address, and are used only to find where players stop and make the App better. The advertising identifier (IDFA) is not used for statistics, and the statistics do not tell us your name or contact details (for leaderboard scores, see section 4).</p>
+<p><strong>Unity.</strong> Purchases are handled with Unity In-App Purchasing. <strong>When you buy or restore, or when a purchase is checked</strong>, the purchase record (product and transaction identifiers and details), an identifier that distinguishes this installation, and device information (model, OS version) are sent to Unity, to process and measure purchases.</p>
 <p>The App never asks for location permission. Apart from the approximate region above, no location data is used.</p>
 
 <h2>2. Data we do not collect</h2>
 <p>Through the App, we never collect your name, email address, phone number, precise (GPS) location or anything else that identifies you.</p>
 
 <h2>3. Data stored only on your device</h2>
-<p>Your progress (best score, number of games, coins, outfits, rooms and steamers, daily goals, tries and score on Today's Steamer, remaining energy), the reference numbers of energy purchases already delivered, whether you bought "No ads" or "All outfits", and your music, sound and haptics settings are stored on your device. Except for scores sent to the leaderboards and the statistics in section 1, they never leave your device. Deleting the App erases your progress, coins and items bought with coins. No ads and All outfits can be restored with "Restore"; remaining energy, including energy you bought, is erased and cannot be restored. When you tap Share, an image of your score is handed to the iOS share sheet; you choose where it goes.</p>
+<p>Your progress (best score, number of games, coins, outfits, rooms and steamers, daily goals, tries and score on Today's Steamer, remaining energy), the reference numbers of energy purchases already delivered, whether you bought "No ads" or "All outfits", and your music, sound and haptics settings are stored on your device. Except for scores sent to the leaderboards and the statistics and purchase records in section 1, they never leave your device. Deleting the App erases your progress, coins and items bought with coins. No ads and All outfits can be restored with "Restore"; remaining energy, including energy you bought, is erased and cannot be restored. When you tap Share, an image of your score is handed to the iOS share sheet; you choose where it goes.</p>
 
 <h2>4. Third-party services</h2>
-<p>Payments are processed by Apple under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>; we never receive your payment details. Ads are served by Google AdMob under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> (<a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>). The same policy applies to Google Analytics for Firebase, which we use for gameplay statistics.</p>
+<p>Payments are processed by Apple under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>; we never receive your payment details. Ads are served by Google AdMob under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> (<a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>). The same policy applies to Google Analytics for Firebase, which we use for gameplay statistics. The purchase component is covered by the <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>.</p>
 
 <p>Leaderboards use Apple's <strong>Game Center</strong>. Only while you are signed in to Game Center, the score of each finished game and your best score are sent to Apple. The leaderboards show your score with your Game Center nickname and picture to other players. Everything else in the App works without signing in. To stop, sign out in <strong>Settings › Game Center</strong> on your iPhone. The App does not read your Game Center name or ID.</p>
 
